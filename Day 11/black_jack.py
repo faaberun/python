@@ -8,7 +8,6 @@ def deal_card():
 
 def calculate_score(cards):
     score = sum(cards)
-
     
     if len(cards) == 2 and score == 21:
         score = 0
@@ -21,13 +20,6 @@ def calculate_score(cards):
     return score     
 
 def compare(user_final_score, computer_final_score):
-#Hint 13: Create a function called compare() and pass in the user_score and computer_score. 
-#If the computer and user both have the same score, then it's a draw. 
-#If the computer has a blackjack (0), then the user loses. 
-#If the user has a blackjack (0), then the user wins. 
-#If the user_score is over 21, then the user loses. 
-#If the computer_score is over 21, then the computer loses. 
-#If none of the above, then the player with the highest score wins.
     if user_final_score == computer_final_score:
         print("It's a draw")
     elif computer_final_score == 0:
@@ -59,12 +51,6 @@ while start_game == 'y':
     print(f"User cards: {user_cards}, score: {user_score}")
     print(f"Computer's first card: {computer_cards[0]}")
 
-    # if user_score == 0:
-    #     print("User wins with blackjack!")
-    #     exit
-    # elif computer_score == 0:
-    #     print("Computer wins with blackjack!")
-    #     exit
     another_card = 'y'
 
     while user_score < 21 and user_score != 0 and another_card == 'y':
